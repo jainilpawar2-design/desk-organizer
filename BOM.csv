@@ -1,6 +1,6 @@
-Item No.,Part Name,Quantity,Material,Manufacturing Process,Finish,Notes
-1,Fillet049,1,PLA,FDM 3D Printing,As Printed,Separate solid body
-2,Fillet024,1,PLA,FDM 3D Printing,As Printed,Separate solid body
-3,Chamfer018,1,PLA,FDM 3D Printing,As Printed,Separate solid body
-4,Pad027,1,PLA,FDM 3D Printing,As Printed,Separate solid body
-5,Pad026,1,PLA,FDM 3D Printing,As Printed,Separate solid body
+Item No.,Part Name,Quantity,Material,Model Volume (cm3),Estimated Solid PLA Weight (g),Recommended Filament,Filament Link,Manufacturing Process
+1,Fillet049,1,PLA,432.34,536.1,Bambu Lab PLA Basic 1.75mm,https://kspelectronics.in/product/bambu-lab-pla-basic-filament/,FDM 3D Printing
+2,Fillet024,1,PLA,137.17,170.1,Bambu Lab PLA Basic 1.75mm,https://kspelectronics.in/product/bambu-lab-pla-basic-filament/,FDM 3D Printing
+3,Chamfer018,1,PLA,658.23,816.2,Bambu Lab PLA Basic 1.75mm,https://kspelectronics.in/product/bambu-lab-pla-basic-filament/,FDM 3D Printing
+4,Pad027,1,PLA,163.33,202.5,Bambu Lab PLA Basic 1.75mm,https://kspelectronics.in/product/bambu-lab-pla-basic-filament/,FDM 3D Printing
+5,Pad026,1,PLA,98.53,122.2,Bambu Lab PLA Basic 1.75mm,https://kspelectronics.in/product/bambu-lab-pla-basic-filament/,FDM 3D Printing
