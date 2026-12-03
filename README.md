@@ -1,9 +1,8 @@
 # Desk Organizer
 
-A 3D-printable desk organizer designed to help keep your workspace neat and organized. The model is provided in STEP format, allowing it to be opened and modified in CAD software before printing.
+A 3D-printable desk organizer designed to help keep your workspace neat and organized. 
 
-
-
+Demo Image(this image is of a prototype which is missing a few things.)![alt text](1691095933679.webp)
 ## Features
 
 - Multi-part 3D model.
